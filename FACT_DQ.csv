@@ -1,0 +1,18 @@
+﻿RULE,SEVERITY,RETAILER,STORE_KEY,DATE_KEY,RETAILER_ITEM_CODE,DETAIL
+ITEM_WITHOUT_BARCODE,HIGH,CARREFOUR,,,330056,No barcode on any row: AL RIFAI ALMONDS SMOKED 200GR
+NET_SALES_MISMATCH,HIGH,LULU,LULU|LU105,2026-11-08,LU700100,Gross 334.75 - discount 0.00 <> net 337.75
+PACK_SIZE_NOT_PARSED,HIGH,CARREFOUR,,,330063,Could not read pack size from: BEST RAW ALMOND BAG FAMILY PACK
+UNPARSED_VALUE,HIGH,LULU,LULU|LU101,2026-11-15,LU700100,"Unreadable value (period=2026-11-15, qty=9, net=231.75, gross=n/a, discount=0.00) in lulu_uae_epos_2026_11.csv row 51; excluded from fact"
+UNPARSED_VALUE,HIGH,CARREFOUR,CARREFOUR|C202,,330035,"Unreadable value (period=31/02/2026, qty=15, net=274.35, gross=, discount=0.00) in carrefour_uae_epos_2026_11.csv row 16; excluded from fact"
+UNPARSED_VALUE,HIGH,CARREFOUR,CARREFOUR|C203,2026-11-08,330035,"Unreadable value (period=08/11/2026, qty=N/A, net=146.32, gross=, discount=0.00) in carrefour_uae_epos_2026_11.csv row 26; excluded from fact"
+NEW_SKU,INFO,,,2026-11-29,PROD-004,First seen 2026-11-29: FANCY NUTS ROASTED SALTED CASHEW 125G - review and enrich
+BLANK_PROMO_FLAG,LOW,CARREFOUR,CARREFOUR|C201,2026-11-08,330000,Retailer promo flag blank; promo status inferred from price/discount
+BLANK_PROMO_FLAG,LOW,CARREFOUR,CARREFOUR|C202,2026-11-08,330000,Retailer promo flag blank; promo status inferred from price/discount
+BLANK_PROMO_FLAG,LOW,CARREFOUR,CARREFOUR|C203,2026-11-08,330000,Retailer promo flag blank; promo status inferred from price/discount
+BLANK_PROMO_FLAG,LOW,CARREFOUR,CARREFOUR|C204,2026-11-08,330000,Retailer promo flag blank; promo status inferred from price/discount
+BLANK_PROMO_FLAG,LOW,CARREFOUR,CARREFOUR|C205,2026-11-08,330000,Retailer promo flag blank; promo status inferred from price/discount
+BLANK_PROMO_FLAG,LOW,LULU,LULU|LU104,2026-11-08,LU700100,Retailer promo flag blank; promo status inferred from price/discount
+MISSING_BARCODE_ROW,LOW,LULU,LULU|LU103,2026-11-08,LU700100,Barcode blank on this row (filled from other rows of the item)
+DUPLICATE_ROW,MEDIUM,LULU,LULU|LU101,2026-11-08,LU700105,Exact duplicate of source row (removed from fact)
+MISSING_STORE_PERIOD,MEDIUM,LULU,LULU|LU104,2026-11-22,,Store has data in other periods but none in this one
+NEGATIVE_OR_ZERO_QTY,MEDIUM,LULU,LULU|LU102,2026-11-08,LU700100,Qty = -22 (return?) excluded from fact
